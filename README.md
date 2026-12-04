@@ -1,142 +1,229 @@
-PR.4 : 
-# 📊 SPREAD LOCATOR
-### A Statistical Distribution Analysis Model
+# 🚀 PR.4 — Calculative Foundation
+### Exploring the Mathematics Behind Data Science, Linear Algebra & Machine Learning
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-Numerical_Computing-013243?logo=numpy" />
-  <img src="https://img.shields.io/badge/Pandas-Data_Analysis-150458?logo=pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-Visualization-orange?logo=plotly" />
-  <img src="https://img.shields.io/badge/Seaborn-Statistical_Visualization-4C72B0" />
-  <img src="https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter" />
-  <img src="https://img.shields.io/badge/License-MIT-green.svg" />
+  <img src="https://img.shields.io/badge/Python-3.13+-blue?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-Notebook-orange?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <b>Discover the distribution. Measure the spread. Understand the data.</b>
+  <b>From Mathematical Theory to Practical Implementation.</b><br>
+  Understanding how vectors, matrices, transformations and eigen-decomposition power modern data science.
 </p>
 
 ---
 
-## 🚀 Project Overview
+## 📌 About The Project
 
-**Spread Locator** is a statistical analysis project designed to explore, identify, and understand the distribution and spread of data through statistical techniques, mathematical foundations, and visual interpretations.
+**PR.4 — Calculative Foundation** is a hands-on Python project designed to explore the mathematical foundations of Data Science and Machine Learning through practical implementation.
 
-In real-world data analysis, understanding the average alone is not enough. Two datasets can have identical means but completely different distributions, variability, and patterns.
+Instead of learning mathematical concepts only through formulas, this project demonstrates how mathematical operations work using real numerical data, Python programming, NumPy and Pandas.
 
-This project explores how statistical measures, probability distributions, Q-Q plots, and data transformations can help uncover the underlying characteristics of a dataset.
+The project uses a dataset containing the academic scores of five students across three subjects:
 
-The project follows a combination of **theoretical understanding and practical Python implementation**, connecting statistical mathematics with real-world data analysis.
+- Mathematics
+- Statistics
+- Python
+
+This dataset serves as the foundation for exploring vector representations, matrix operations, geometric transformations, dimensionality and eigen-decomposition.
+
+**The main objective is to connect mathematical intuition with computational implementation.**
 
 ## 🎯 Project Objectives
 
-The primary objectives of this project are:
-
-- Understand the fundamental concepts of probability distributions.
-- Analyze the central tendency and variability of data.
-- Identify different distribution patterns.
-- Measure the spread and dispersion of observations.
-- Interpret data using statistical visualizations.
-- Understand and construct Q-Q plots.
-- Apply statistical transformations to improve distribution characteristics.
-- Explore probability functions and their practical applications.
-- Derive meaningful statistical insights from an e-commerce dataset.
-
-## 🏢 Business Scenario
-
-Imagine working as a **Data Analyst for an E-Commerce Platform**.
-
-The company collects large amounts of customer and transaction data. However, raw data does not always provide meaningful insights.
-
-Some variables may follow a normal distribution, while others may exhibit skewness, extreme values, or irregular patterns.
-
-Your responsibility as a data analyst is to investigate the dataset and answer questions such as:
-
-1. How is the data distributed?
-2. Is the dataset normally distributed?
-3. How much variability exists in the observations?
-4. Are there any extreme values or outliers?
-5. Which probability distribution describes the data?
-6. Can statistical transformations improve the distribution?
-7. What meaningful conclusions can be derived from statistical analysis?
-
-**The ultimate goal is to transform raw data into statistically meaningful information.**
+- Understand vector representation and dimensional spaces.
+- Implement L1 and L2 vector norms.
+- Explore dot products, cross products and vector projections.
+- Perform matrix addition, multiplication and transposition.
+- Understand matrix inverses and determinants.
+- Explore linear transformations and geometric interpretations.
+- Understand dimensionality from 2D to higher-dimensional spaces.
+- Calculate covariance matrices, eigenvalues and eigenvectors.
+- Establish the mathematical foundation of Principal Component Analysis (PCA).
 
 ---
 
-## 🧠 Statistical Concepts Covered
+## 🧠 Concepts & Implementations
 
-### 1. Measures of Central Tendency
+### PART A — Vector & Matrix Fundamentals
 
-Measures of central tendency identify the central or representative value of a dataset.
+Explore the fundamental operations of vectors and understand how student performance can be represented mathematically.
 
-| Concept | Mathematical Formula |
-|---|---|
-| Mean | (bar{x} = {sum(x_i)} / {n}) |
-| Median | Middle observation |
-| Mode | Most frequently occurring value |
+| No. | Concept | Implementation |
+|---|---|---|
+| 01 | Vector Representation | Represent student scores as vectors |
+| 02 | L1 & L2 Norms | Calculate vector magnitude |
+| 03 | Dot Product | Measure vector alignment |
+| 04 | Cross Product | Calculate perpendicular vectors in 3D |
+| 05 | Vector Projection | Project one student's profile onto another |
 
-### 2. Measures of Dispersion
+**Key Mathematical Concepts:**
 
-Measures of dispersion describe how widely observations are distributed around the center.
+- Euclidean distance
+- Manhattan norm
+- Vector magnitude
+- Angular relationships
+- Orthogonality
+- Projection and residuals
 
-| Concept | Mathematical Formula |
-|---|---|
-| Range | Maximum − Minimum |
-| Variance | (sigma^2 = {sum(x_i - mu)^2} / {N}) |
-| Standard Deviation | (sigma = {sigma^2}) |
-| Interquartile Range | (IQR = Q_3 - Q_1) |
-| Coefficient of Variation | (CV = {sigma} / {mu} * times100) |
+### PART B — Matrix Operations
 
-### 3. Probability Distributions
+Understand how matrices organize datasets and enable mathematical computations.
 
-Probability distributions describe how probabilities are assigned to possible values of a random variable.
+| No. | Concept | Implementation |
+|---|---|---|
+| 01 | Matrix Construction | Create a student-subject matrix |
+| 02 | Matrix Addition | Apply a uniform bonus to scores |
+| 03 | Matrix Multiplication | Calculate the subject Gram matrix |
+| 04 | Transpose | Convert rows into columns |
+| 05 | Matrix Inverse | Calculate the inverse of the Gram matrix |
+| 06 | Determinant | Calculate the determinant of a square matrix |
 
-**Major distribution types:**
+**Key Mathematical Concepts:**
 
-| Distribution | Description |
-|---|---|
-| Normal Distribution | Symmetrical, bell-shaped distribution |
-| Binomial Distribution | Number of successes in fixed independent trials |
-| Poisson Distribution | Number of events occurring within a fixed interval |
-| Uniform Distribution | Equal probability across a defined interval |
-| Exponential Distribution | Models waiting times between events |
+- Matrix dimensions
+- Element-wise addition
+- Matrix multiplication
+- Identity matrices
+- Invertibility
+- Determinants and matrix rank
 
-### 4. Distribution Shape Analysis
+### PART C — Linear Transformations & Geometry
 
-Understand the shape and characteristics of a dataset through:
+Explore the geometric interpretation of linear algebra.
 
-- **Skewness:** Measures the asymmetry of a distribution.
-- **Kurtosis:** Measures the heaviness of distribution tails relative to a normal distribution.
-- **Symmetry:** Determines whether the distribution is balanced around its center.
-- **Outlier Detection:** Identifies observations that differ significantly from the rest of the dataset.
+| No. | Concept | Implementation |
+|---|---|---|
+| 01 | Linear Transformations | Transform vectors using matrices |
+| 02 | Lines | Understand one-dimensional subspaces |
+| 03 | Planes | Explore two-dimensional subspaces |
+| 04 | Hyperplanes | Understand higher-dimensional geometry |
+| 05 | Dimensionality | Explore 2D, 3D and higher-dimensional datasets |
 
-### 5. Q-Q Plot (Quantile-Quantile Plot)
+**Key Mathematical Concepts:**
 
-A Q-Q plot compares the quantiles of an observed dataset against the theoretical quantiles of a selected probability distribution.
+- Scaling transformations
+- Geometric representation
+- Coordinate spaces
+- Linear subspaces
+- Dimensionality and hyperplanes
 
-It helps determine whether the dataset approximately follows a particular theoretical distribution, especially the normal distribution.
+### PART D — Eigenvalues & Decomposition
 
-### 6. Statistical Transformations
+Explore how eigenvalues and eigenvectors reveal the underlying structure of a dataset.
 
-Data transformations help modify the distribution and improve its statistical characteristics.
+| No. | Concept | Implementation |
+|---|---|---|
+| 01 | Covariance Matrix | Calculate relationships between subjects |
+| 02 | Eigenvalues | Measure variance along principal directions |
+| 03 | Eigenvectors | Identify principal directions |
+| 04 | Eigen-decomposition | Decompose a symmetric covariance matrix |
+| 05 | PCA Foundation | Understand dimensionality reduction |
 
-Common transformations include:
+**Key Mathematical Concepts:**
 
-- Log Transformation
-- Square Root Transformation
-- Cube Root Transformation
-- Box-Cox Transformation
-- Yeo-Johnson Transformation
+- Covariance
+- Eigenvalues and eigenvectors
+- Characteristic equations
+- Symmetric matrices
+- Positive semi-definite matrices
+- Principal Component Analysis
 
-### 7. Probability Functions
+---
 
-Understand the mathematical functions used to calculate probabilities:
+## 📊 Dataset Overview
 
-- PDF – Probability Density Function
-- PMF – Probability Mass Function
-- CDF – Cumulative Distribution Function
-- PPF – Percent Point Function (Inverse CDF)
+The project uses a sample dataset of five students and three academic subjects.
+
+| Student | Mathematics | Statistics | Python |
+|:---:|---:|---:|---:|
+| S1 | 80 | 75 | 90 |
+| S2 | 65 | 70 | 60 |
+| S3 | 90 | 85 | 95 |
+| S4 | 55 | 60 | 65 |
+| S5 | 75 | 80 | 70 |
+
+**Dataset Dimensions:**
+
+- Number of observations: 5
+- Number of features: 3
+- Matrix dimensions: 5 × 3
+- Mathematical space: R³ per student
+
+The dataset is converted into a NumPy array for mathematical operations and initially organized using a Pandas DataFrame.
+
+---
+
+## 🔬 Selected Computational Results
+
+The following results are obtained from the practical notebook.
+
+**1. Vector Norms — Student S1**
+
+```python
+L1 = np.linalg.norm(S1, ord=1)
+L2 = np.linalg.norm(S1, ord=2)
+```
+
+| Operation | Result |
+|---|---:|
+| L1 Norm | 245.00 |
+| L2 Norm | 141.86 |
+
+**2. Dot Product — S1 and S2**
+
+```python
+Dot = np.dot(S1, S2)
+```
+
+Result:
+
+```text
+15850
+```
+
+**3. Cross Product — S1 and S2**
+
+```python
+Cross = np.cross(S1, S2)
+```
+
+Result:
+
+```text
+[-1800  1050   725]
+```
+
+**4. Eigenvalues of the Covariance Matrix**
+
+```python
+Covariance = np.cov(X, rowvar=False)
+
+Eigenvalues, Eigenvectors = np.linalg.eigh(Covariance)
+```
+
+Eigenvalues in descending order:
+
+```text
+[464.77191599
+  51.95154564
+   0.77653837]
+```
+
+Approximate variance explained:
+
+| Principal Component | Variance Explained |
+|---|---:|
+| PC1 | 89.81% |
+| PC2 | 10.04% |
+| PC3 | 0.15% |
+
+**Observation:** The first principal component captures approximately 89.81% of the total variance in this sample dataset.
+
+This demonstrates how eigen-decomposition helps identify the most informative directions in data.
 
 ---
 
@@ -145,38 +232,15 @@ Understand the mathematical functions used to calculate probabilities:
 | Technology | Purpose |
 |---|---|
 | Python | Core programming language |
-| NumPy | Numerical and mathematical operations |
-| Pandas | Data manipulation and analysis |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
-| SciPy | Statistical functions and probability distributions |
-| Jupyter Notebook | Interactive practical implementation |
-| Microsoft Excel | Dataset storage and management |
+| NumPy | Numerical and linear algebra computations |
+| Pandas | Dataset creation and manipulation |
+| Jupyter Notebook | Interactive development and execution |
 
----
+### Libraries Used
 
-## 📁 Repository Structure
-
-```text
-3.-Spread-Locator/
-│
-├── Images/
-│   └── Project visualizations and screenshots
-│
-├── Practical_PR_3.ipynb
-│   └── Practical statistical implementation
-│
-├── PR_3.Theory.docx
-│   └── Theoretical concepts and explanations
-│
-├── spread_locator_dataset.xlsx
-│   └── Dataset used for statistical analysis
-│
-├── LICENSE
-│   └── MIT License
-│
-└── README.md
-    └── Project documentation
+```python
+import numpy as np
+import pandas as pd
 ```
 
 ---
@@ -185,138 +249,139 @@ Understand the mathematical functions used to calculate probabilities:
 
 Follow these steps to run the project locally.
 
-### Step 1: Clone the Repository
+**Step 1 — Clone the repository**
 
 ```bash
-git clone https://github.com/TusharBagle/3.-Spread-Locator.git
+git clone https://github.com/TusharBagle/PR.4-Calculative-Foundation.git
 ```
 
-### Step 2: Navigate to the Project Directory
+**Step 2 — Navigate to the project directory**
 
 ```bash
-cd 3.-Spread-Locator
+cd PR.4-Calculative-Foundation
 ```
 
-### Step 3: Install Required Libraries
+**Step 3 — Install dependencies**
 
 ```bash
-pip install numpy pandas matplotlib seaborn scipy openpyxl jupyter
+pip install numpy pandas jupyter
 ```
 
-### Step 4: Launch Jupyter Notebook
+**Step 4 — Launch Jupyter Notebook**
 
 ```bash
 jupyter notebook
 ```
 
-### Step 5: Execute the Practical Notebook
-
-Open:
+**Step 5 — Open the practical notebook**
 
 ```text
-Practical_PR_3.ipynb
+Practical_PR_4.ipynb
 ```
 
-Run the notebook cells sequentially to explore the statistical analysis.
+Run the notebook cells sequentially to explore the implementations and computational results.
 
 ---
 
-## 📊 Project Workflow
-
-The project follows a structured statistical analysis pipeline:
+## 📁 Repository Structure
 
 ```text
-        Raw Dataset
-             |
-             ▼
-       Data Loading
-             |
-             ▼
-      Data Exploration
-             |
-             ▼
-  Descriptive Statistics
-             |
-             ▼
-   Distribution Analysis
-             |
-             ▼
-   Spread & Variability
-             |
-             ▼
-       Q-Q Plots
-             |
-             ▼
- Statistical Transformations
-             |
-             ▼
-    Probability Analysis
-             |
-             ▼
-   Statistical Insights
+PR.4-Calculative-Foundation/
+│
+├── Practical_PR_4.ipynb
+│
+├── Part A - Theory of Vectors & Matrices.pdf
+│
+├── LICENSE
+│
+└── README.md
 ```
+
+| File | Description |
+|---|---|
+| `Practical_PR_4.ipynb` | Practical Python implementation |
+| `Part A - Theory of Vectors & Matrices.pdf` | Mathematical theory and explanations |
+| `LICENSE` | MIT License |
+| `README.md` | Project documentation |
 
 ---
 
-## 📚 Learning Outcomes
+## 💡 Learning Outcomes
 
-After completing this project, you will develop an understanding of:
+Through this project, I explored how mathematical concepts translate into computational operations.
 
-- How to analyze real-world datasets statistically.
-- How to distinguish between different probability distributions.
-- How to calculate and interpret measures of dispersion.
-- How to identify skewness and kurtosis.
-- How to interpret Q-Q plots.
-- How to apply mathematical transformations.
-- How to work with probability distribution functions.
-- How to connect theoretical statistics with practical Python programming.
+Some important takeaways:
+
+1. **Vectors represent data:** Individual observations can be modeled as points in multidimensional spaces.
+2. **Matrices organize information:** Datasets can be represented and manipulated using matrix operations.
+3. **Geometry explains relationships:** Dot products, cross products and projections provide geometric interpretations of data.
+4. **Transformations change representations:** Matrices can scale and transform vectors between coordinate spaces.
+5. **Eigen-decomposition reveals structure:** Eigenvalues and eigenvectors help identify important directions of variation.
+6. **Mathematics powers Machine Learning:** These concepts form the foundation of PCA, dimensionality reduction and many other ML techniques.
+
+---
+
+## 🚀 Real-World Applications
+
+The mathematical foundations explored in this project are widely used in:
+
+- **Data Science:** Numerical data representation and feature analysis.
+- **Machine Learning:** Feature transformations and dimensionality reduction.
+- **Artificial Intelligence:** Vector representations and mathematical optimization.
+- **Statistics:** Covariance and relationships between variables.
+- **Computer Vision:** Geometric transformations and multidimensional representations.
+- **Information Retrieval:** Vector similarity and cosine similarity.
+
+---
 
 ## 🔮 Future Enhancements
 
-Potential improvements to this project include:
+Potential improvements to extend this project:
 
-- Automated probability distribution identification.
-- Interactive statistical dashboards.
-- Automated outlier detection.
-- Comparative distribution analysis.
-- Advanced goodness-of-fit testing.
-- Automated statistical reporting.
-- Interactive distribution visualization.
+- [ ] Implement complete PCA from scratch.
+- [ ] Visualize vectors and transformations using Matplotlib.
+- [ ] Create 2D and 3D geometric visualizations.
+- [ ] Compare NumPy implementations with manual mathematical calculations.
+- [ ] Explore Singular Value Decomposition (SVD).
+- [ ] Add interactive visualizations for eigenvectors and principal components.
+- [ ] Expand the dataset to explore higher-dimensional feature spaces.
+
+---
+
+## 📚 References & Learning Resources
+
+- [NumPy Documentation](https://numpy.org/doc/)
+- [Pandas Documentation](https://pandas.pydata.org/docs/)
+- [Python Documentation](https://docs.python.org/3/)
+- [Jupyter Documentation](https://docs.jupyter.org/)
+- [Linear Algebra — MIT OpenCourseWare](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/)
 
 ---
 
 ## 👨‍💻 Author
 
-**Tushar Bagle**
+**Kanish Singh**
 
-Aspiring Data Scientist | Python | Statistics | Machine Learning
+Aspiring Data Science & Machine Learning Enthusiast
 
-GitHub: [@TusharBagle](https://github.com/TusharBagle)
+Interested in Python Programming, Statistics, Mathematics, Linear Algebra and Machine Learning.
 
-Project Repository: [3.-Spread-Locator](https://github.com/TusharBagle/3.-Spread-Locator)
+<p align="center">
+  <a href="https://github.com/TusharBagle">
+    <img src="https://img.shields.io/badge/GitHub-TusharBagle-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
 ## 📜 License
 
-This project is licensed under the **MIT License**.
-
-You are free to use, modify, and distribute this project according to the terms of the license.
-
-See the [LICENSE](LICENSE) file for details.
+This project is distributed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
 
 ---
 
 <p align="center">
-  <b>📈 Statistics is not just about numbers. It is about discovering the patterns hidden within data.</b>
+  <b>Mathematics is not just about solving equations — it is about understanding the structure behind data.</b>
+  <br><br>
+  ⭐ If you find this project interesting, consider giving it a star!
 </p>
-
-<p align="center">
-  ⭐ If you find this project useful, consider giving the repository a star!
-</p>
-
---
-
-
-# Author 
-Kanish Singh
